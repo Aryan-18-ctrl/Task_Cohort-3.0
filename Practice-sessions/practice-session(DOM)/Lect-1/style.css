@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    padding: 40px;
+}
+
+form {
+    width: 400px;
+    margin: 0 auto 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+form input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: .3s;
+}
+
+form input:focus {
+    border-color: #4f46e5;
+}
+
+form button {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+form button:hover {
+    background: #3730a3;
+}
+
+#students {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); 
+    width:100%;
+    gap:20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.1);
+    border-left: 5px solid #4f46e5;
+    transition: .3s;
+    max-width: 350px;
+    width: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,.15);
+}
+
+.card p {
+    font-size: 17px;
+    margin: 10px 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.card span {
+    color: #4f46e5;
+    font-weight: normal;
+}
+.bvtndiv{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    gap: 10px;
+}
+
+.bvtndiv button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.del{
+    background: #ef4444;
+}
+
+.del:hover{
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+.edit{
+    background: #3b82f6;
+}
+
+.edit:hover{
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.bvtndiv button:active{
+    transform: scale(0.96);
+}
+#students{
+    text-align: center;
+}
